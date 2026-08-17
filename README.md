@@ -10,7 +10,7 @@
 ## 安装（最终用户）
 
 ```powershell
-dsh plugin --profile web add github:<你的GitHub名>/dsh-updater
+dsh plugin --profile web add github:Albertban/dsh-updater
 ```
 
 然后**重启 dsh web** → 设置 → 插件 → 更新。
