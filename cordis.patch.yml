@@ -1,0 +1,5 @@
+# dsh-updater bundle patch: mounts the host-only one-click DSH updater
+# (agent tool `dsh_update` + loopback /dsh-update routes).
+- insert:
+    - id: dsh-updater
+      name: 'dsh-updater'
